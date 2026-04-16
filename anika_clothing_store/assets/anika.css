@@ -1,0 +1,118 @@
+/* Shared UI theme for Anika Clothing (nude/cream, modern minimal) */
+
+:root {
+  --cream: #FDF7F0;
+  --beige: #EEDCC7;
+  --text: #2B1F1A;
+  --muted: rgba(43, 31, 26, 0.72);
+  --card: #ffffff;
+  --border: rgba(238, 220, 199, 0.92);
+  --shadow: 0 10px 30px rgba(43, 31, 26, 0.06);
+  --radius: 18px;
+}
+
+body.anika-body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+.anika-topbar {
+  background: rgba(253, 247, 240, 0.92);
+  border-bottom: 1px solid rgba(238, 220, 199, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.anika-brand {
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--text) !important;
+}
+
+.anika-nav-link {
+  color: var(--text) !important;
+  font-weight: 700;
+}
+
+.anika-dropdown-menu {
+  border: 1px solid rgba(238, 220, 199, 0.95);
+  border-radius: 14px;
+  padding: 8px;
+}
+
+.anika-dropdown-item {
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.anika-dropdown-item:hover {
+  background: rgba(238, 220, 199, 0.25);
+}
+
+.anika-cart-btn {
+  border: 1px solid rgba(238, 220, 199, 0.95);
+  background: rgba(238, 220, 199, 0.18);
+  border-radius: 999px;
+  font-weight: 800;
+  color: var(--text) !important;
+}
+
+.anika-cart-btn:hover {
+  background: rgba(238, 220, 199, 0.28);
+}
+
+.anika-footer {
+  border-top: 1px solid rgba(238, 220, 199, 0.7);
+  background: rgba(255, 255, 255, 0.4);
+  padding: 26px 0 40px;
+}
+
+.anika-footer input {
+  border-radius: 999px;
+  border: 1px solid rgba(238, 220, 199, 0.95);
+  padding: 12px 14px;
+  min-width: 280px;
+  background: #fff;
+  font-family: inherit;
+  font-weight: 650;
+}
+
+.anika-sub-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 16px;
+  background: var(--text);
+  color: #fff;
+  font-weight: 900;
+}
+
+.anika-surface {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.anika-primary-btn {
+  border-radius: 999px;
+  padding: 11px 16px;
+  background: var(--text);
+  color: #fff;
+  border: none;
+  font-weight: 900;
+}
+
+.anika-ghost-btn {
+  border-radius: 999px;
+  padding: 11px 16px;
+  border: 1px solid rgba(238, 220, 199, 0.95);
+  background: transparent;
+  color: var(--text);
+  font-weight: 900;
+}
+
+.anika-ghost-btn:hover,
+.anika-primary-btn:hover {
+  filter: brightness(1.05);
+}
+
